@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 70" width="140" height="70">
+  <g fill="currentColor">
+    <!-- D -->
+    <path d="M 10 8 H 36 C 49 8 59 16 59 28 C 59 40 49 48 36 48 H 10 Z M 21 17 V 39 H 35 C 42 39 48 34 48 28 C 48 22 42 17 35 17 Z" />
+    <!-- & -->
+    <path d="M 72 38 C 70 35 68 33 65 31 C 63 28 61 25 61 21 C 61 14 66 9 73 9 C 80 9 85 13 85 19 C 85 23 82 26 78 29 L 88 41 C 90 38 92 34 93 31 H 100 C 98 37 95 42 91 46 L 99 56 H 90 L 82 46 C 80 48 77 50 74 51 C 71 52 68 53 64 53 C 58 53 52 48 52 41 C 52 35 57 31 63 29 C 62 27 61 25 61 21 C 61 18 63 15 67 13 C 69 12 71 11 73 11 C 77 11 79 14 79 18 C 79 21 77 24 74 26 C 72 28 69 30 66 32 C 64 34 62 37 62 41 C 62 45 65 48 69 48 C 72 48 76 46 79 43 Z M 70 35 C 68 37 66 39 66 42 C 66 44 68 46 70 46 C 73 46 75 44 77 42 L 70 35 Z" />
+    <!-- G -->
+    <path d="M 124 17 C 120 11 113 8 104 8 C 91 8 82 17 82 28 C 82 39 91 48 104 48 C 114 48 122 42 124 32 H 104 V 24 H 133 V 32 C 131 46 120 56 104 56 C 86 56 72 43 72 28 C 72 13 86 0 104 0 C 117 0 127 5 133 13 Z" />
+    <!-- DOLCE & GABBANA -->
+    <text x="70" y="66" font-family="'Futura', 'Montserrat', 'Century Gothic', 'Helvetica Neue', Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="2.8" text-anchor="middle">DOLCE &amp; GABBANA</text>
+  </g>
+</svg>

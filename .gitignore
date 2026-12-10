@@ -1,0 +1,33 @@
+# Environment / Local Config
+.env
+config.local.php
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+
+# Keep uploads folder structure, but don't track dynamic user uploads if desired
+# uploads/products/*
+# !uploads/products/placeholder.svg
+
+
+
+
+# Sensitive database configuration
+config/database.php
+
+# Ignore nested duplicate project
+/ecommerce-catalog/
+
+# Ignore uploaded user files
+/uploads/*

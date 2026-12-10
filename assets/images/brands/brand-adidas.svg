@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" width="120" height="70" fill="currentColor">
+  <!-- Adidas 3-Bar Badge of Sport -->
+  <path d="M12.7 54.2H0l21.5-37.3h12.7L12.7 54.2zm36.8 0H36.8L64.8 5.6h12.7L49.5 54.2zm36.8 0H73.6L108.6 0H120L86.3 54.2z"/>
+  <!-- Adidas text -->
+  <text x="60" y="68" font-family="'Century Gothic', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="900" letter-spacing="2.5" text-anchor="middle">adidas</text>
+</svg>
